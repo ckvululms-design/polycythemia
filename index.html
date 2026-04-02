@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>獸醫紅血球增多症（Polycythemia）分類與診斷流程</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a8a',
+                        secondary: '#3b82f6',
+                        accent: '#f59e0b',
+                        danger: '#ef4444',
+                        success: '#10b981'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+        .flow-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+        .flow-card:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased p-4 md:p-8">
+
+    <div class="max-w-5xl mx-auto">
+        
+        <!-- Header -->
+        <header class="bg-primary text-white rounded-2xl p-6 md:p-10 mb-8 shadow-lg">
+            <div class="flex items-center gap-4 mb-4">
+                <i class="fas fa-notes-medical text-4xl text-blue-200"></i>
+                <h1 class="text-3xl md:text-4xl font-bold">紅血球增多症 (Polycythemia) 臨床診斷與分類指引</h1>
+            </div>
+            <p class="text-blue-100 text-lg leading-relaxed">
+                紅血球增多症是指血液中血容比（Hct）、紅血球總數及血紅素（Hb）濃度異常上升。本指引整合 <strong>紅血球生成素 (EPO)</strong> 與 <strong>動脈血氧分壓 (PO<sub>2</sub>)</strong> 的關鍵指標，協助臨床獸醫師精確區分原發性與繼發性疾病。
+            </p>
+        </header>
+
+        <!-- Level 1: Relative vs Absolute -->
+        <h2 class="text-2xl font-bold text-slate-700 border-b-2 border-secondary pb-2 mb-6"><i class="fas fa-sitemap mr-2"></i> 第一階段：確認增多症的真實性 (假性 vs. 絕對性)</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            <!-- Relative -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 flow-card border-l-4 border-l-accent">
+                <div class="flex items-center gap-3 mb-4">
+                    <i class="fas fa-tint-slash text-2xl text-accent"></i>
+                    <h3 class="text-xl font-bold text-slate-800">1. 相對性 / 假性紅血球增多症</h3>
+                </div>
+                <p class="text-sm text-slate-500 mb-4 font-semibold">Spurious or Relative Polycythemia</p>
+                <p class="text-slate-600 mb-4">體內的總紅血球質量正常，數值上升是由於血漿容積減少或紅血球重新分布所致。</p>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-2 text-slate-700 bg-slate-50 p-3 rounded-lg">
+                        <i class="fas fa-check-circle text-accent mt-1"></i>
+                        <div>
+                            <strong>脫水 (Dehydration)：</strong><br>因嘔吐、下痢、過度利尿、水分攝取不足或體液流失至體腔，導致血漿容積下降產生血液濃縮。
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-2 text-slate-700 bg-slate-50 p-3 rounded-lg">
+                        <i class="fas fa-check-circle text-accent mt-1"></i>
+                        <div>
+                            <strong>紅血球重新分布：</strong><br>興奮、恐懼或劇烈運動時釋放腎上腺素，引發脾臟收縮，將紅血球擠入全身循環 (馬與貓尤其常見)。
+                        </div>
+                    </li>
+                </ul>
+                <div class="mt-4 p-3 bg-yellow-50 text-yellow-800 rounded-lg text-sm border border-yellow-200">
+                    <i class="fas fa-lightbulb mr-1"></i> <strong>處置：</strong> 輸液校正脫水或安撫動物後重新檢測，數值通常會恢復正常。
+                </div>
+            </div>
+
+            <!-- Absolute -->
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 flow-card border-l-4 border-l-danger">
+                <div class="flex items-center gap-3 mb-4">
+                    <i class="fas fa-chart-line text-2xl text-danger"></i>
+                    <h3 class="text-xl font-bold text-slate-800">2. 絕對性紅血球增多症</h3>
+                </div>
+                <p class="text-sm text-slate-500 mb-4 font-semibold">Absolute Polycythemia</p>
+                <p class="text-slate-600 mb-4">體內真正的紅血球總質量增加，且血漿容積與血漿蛋白濃度通常正常。此時需進入第二階段，利用 EPO 與 PO<sub>2</sub> 找出驅動機制。</p>
+                <div class="flex flex-col items-center justify-center h-32 bg-red-50 rounded-lg border border-red-100">
+                    <p class="text-red-800 font-semibold mb-2">確認為絕對性後，必須檢測：</p>
+                    <div class="flex gap-4">
+                        <span class="px-4 py-2 bg-white text-danger font-bold rounded shadow-sm border border-red-200">EPO 濃度</span>
+                        <span class="px-4 py-2 bg-white text-secondary font-bold rounded shadow-sm border border-blue-200">動脈血氧 PO<sub>2</sub></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Matrix / Diagnostic Logic -->
+        <h2 class="text-2xl font-bold text-slate-700 border-b-2 border-secondary pb-2 mb-6"><i class="fas fa-vial mr-2"></i> 第二階段：核心診斷邏輯 (EPO & PO<sub>2</sub> 分析矩陣)</h2>
+        <div class="bg-white rounded-xl shadow-lg border border-slate-200 overflow-hidden mb-10">
+            <div class="grid grid-cols-1 md:grid-cols-3">
+                <!-- Primary -->
+                <div class="p-6 border-b md:border-b-0 md:border-r border-slate-200 bg-slate-50">
+                    <div class="inline-block px-3 py-1 bg-slate-200 text-slate-700 rounded-full text-xs font-bold mb-3">類型 A</div>
+                    <h3 class="text-lg font-bold text-slate-800 mb-2">原發性絕對性 <br>(真性紅血球增多症 PV)</h3>
+                    <p class="text-sm text-slate-600 mb-4">骨髓幹細胞的增生性腫瘤疾病，製造紅血球<strong>不依賴</strong>缺氧或 EPO 刺激。</p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex justify-between items-center bg-white p-2 rounded border border-slate-200">
+                            <span class="text-sm font-bold text-slate-500">EPO 濃度</span>
+                            <span class="text-sm font-bold text-slate-700">正常低值 或 ↓下降</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white p-2 rounded border border-slate-200">
+                            <span class="text-sm font-bold text-slate-500">血氧 PO<sub>2</sub></span>
+                            <span class="text-sm font-bold text-success">正常 (無缺氧)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary Appropriate -->
+                <div class="p-6 border-b md:border-b-0 md:border-r border-slate-200">
+                    <div class="inline-block px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-bold mb-3">類型 B</div>
+                    <h3 class="text-lg font-bold text-slate-800 mb-2">繼發性：適當的 <br>(代償性) EPO 分泌</h3>
+                    <p class="text-sm text-slate-600 mb-4">身體為應付慢性缺氧而產生的生理代償反應，刺激骨髓製造紅血球。</p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex justify-between items-center bg-slate-50 p-2 rounded border border-slate-200">
+                            <span class="text-sm font-bold text-slate-500">EPO 濃度</span>
+                            <span class="text-sm font-bold text-danger">↑ 升高</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-slate-50 p-2 rounded border border-slate-200">
+                            <span class="text-sm font-bold text-slate-500">血氧 PO<sub>2</sub></span>
+                            <span class="text-sm font-bold text-danger">↓ 下降 (缺氧)</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-500"><strong>常見原因：</strong> 高海拔、慢性肺病、心血管右至左分流 (如法洛氏四重症)。</p>
+                </div>
+
+                <!-- Secondary Inappropriate -->
+                <div class="p-6">
+                    <div class="inline-block px-3 py-1 bg-red-100 text-red-700 rounded-full text-xs font-bold mb-3">類型 C</div>
+                    <h3 class="text-lg font-bold text-slate-800 mb-2">繼發性：不適當的 <br>EPO 分泌</h3>
+                    <p class="text-sm text-slate-600 mb-4">病患無缺氧，但特定器官或組織異常分泌過量的 EPO。</p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex justify-between items-center bg-slate-50 p-2 rounded border border-slate-200">
+                            <span class="text-sm font-bold text-slate-500">EPO 濃度</span>
+                            <span class="text-sm font-bold text-danger">↑ 升高</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-slate-50 p-2 rounded border border-slate-200">
+                            <span class="text-sm font-bold text-slate-500">血氧 PO<sub>2</sub></span>
+                            <span class="text-sm font-bold text-success">正常 (無缺氧)</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-500"><strong>常見原因：</strong> 腎臟疾病(腎盂積水、囊腫)、會分泌 EPO 的腫瘤(伴隨腫瘤症候群，如腎臟癌、脾臟血管肉瘤)。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Important Clinical Caveat Section -->
+        <h2 class="text-2xl font-bold text-slate-700 border-b-2 border-secondary pb-2 mb-6"><i class="fas fa-exclamation-triangle mr-2"></i> 動物醫療檢測EPO的侷限性</h2>
+        <div class="bg-red-50 rounded-xl p-6 border-l-8 border-red-500 mb-10 shadow-sm text-slate-800">
+            <h3 class="text-xl font-bold mb-3 text-red-700">僅依賴 EPO 濃度作為單一診斷指標的潛在風險</h3>
+            <p class="mb-4">雖然 EPO 是區分原發與繼發的理論關鍵，但在犬貓臨床研究中，其數值存在顯著的<strong>重疊性</strong>：</p>
+            <ul class="list-disc pl-6 space-y-2 mb-4 text-slate-700">
+                <li><strong>犬隻研究：</strong> 原發性(中位數 17 mU/mL) 與 繼發性(中位數 30.7 mU/mL) 雖有統計學差異，但數值區間有重疊。</li>
+                <li><strong>貓咪研究：</strong> 在 26 隻 EPO 低或正常的貓中，仍有 <strong>4 隻</strong>最終被診斷為繼發性紅血球增多症。</li>
+            </ul>
+
+            <!-- Added section about human EPO cross-reactivity -->
+            <div class="bg-orange-50 p-4 rounded-lg border border-orange-200 shadow-sm mb-4">
+                <p class="font-bold text-orange-800"><i class="fas fa-microscope mr-2"></i> 試劑特性與判讀重點</p>
+                <p class="text-sm text-slate-700 mt-1 leading-relaxed">
+                    由於犬貓的 EPO 胺基酸序列與人類具有高度的同源性（約有 80-85% 的結構相似），人類的 EPO 檢測試劑能夠產生交叉反應並測出犬貓血清中的 EPO 濃度，這在臨床鑑別診斷上已具備實用價值。然而，由於試劑交叉反應的差異，犬貓目前<strong>並沒有放諸四海皆準的絕對參考區間</strong>，臨床上檢測 EPO 主要的意義在於以<strong>「極端值」</strong>與<strong>「相對趨勢」</strong>作為判斷依據。
+                </p>
+            </div>
+
+            <div class="bg-white p-4 rounded-lg border border-red-200 shadow-sm">
+                <p class="font-bold text-red-600"><i class="fas fa-clipboard-check mr-2"></i> 臨床診斷建議：採用排除法 (Diagnosis of Exclusion)</p>
+                <p class="text-sm text-slate-600 mt-1">低或正常的 EPO 值雖與原發性(PV)一致，但<strong>不能完全排除</strong>繼發性。必須嚴格排除所有心肺疾病、腎臟病變與腫瘤後，並結合骨髓檢查，才能最終確診為真性紅血球增多症 (Polycythemia vera)。</p>
+            </div>
+        </div>
+
+        <!-- Step-by-Step Clinical Workflow -->
+        <h2 class="text-2xl font-bold text-slate-700 border-b-2 border-secondary pb-2 mb-6"><i class="fas fa-clipboard-list mr-2"></i> 標準臨床診斷步驟 (Workflow)</h2>
+        <div class="space-y-4 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-300 before:to-transparent">
+            
+            <!-- Step 1 -->
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-blue-500 text-white font-bold shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">1</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+                    <h4 class="font-bold text-lg text-slate-800 mb-1">評估水合狀態與病史</h4>
+                    <p class="text-sm text-slate-600">排除相對性/假性增多。<br>檢查是否有脫水、嘔吐、下痢。若懷疑緊迫(貓)，待安定後重新採血或給予靜脈輸液後重測 PCV/TP。</p>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-blue-500 text-white font-bold shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">2</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+                    <h4 class="font-bold text-lg text-slate-800 mb-1">檢測動脈血氧 (PO<sub>2</sub>) 與胸腔影像</h4>
+                    <p class="text-sm text-slate-600">排除代償性繼發性增多。<br>若 PO<sub>2</sub> < 80 mmHg，進行胸腔X光與心臟超音波 (Echocardiography)，<span class="font-bold text-red-600 bg-red-50 px-1.5 py-0.5 rounded border border-red-200 shadow-sm">尋找是否存在右至左分流 (PDA、VSD等)先天性心臟病</span> 或嚴重肺病。</p>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-blue-500 text-white font-bold shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">3</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+                    <h4 class="font-bold text-lg text-slate-800 mb-1">腹腔超音波與 EPO 濃度檢測</h4>
+                    <p class="text-sm text-slate-600">排除不適當之繼發性增多。<br>若 PO<sub>2</sub> 正常，進行腹部超音波仔細檢查腎臟(腫瘤/囊腫)與脾臟等。同步抽血檢測 EPO 濃度 (若 EPO 顯著升高則支持繼發性)。</p>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-primary text-white font-bold shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">4</div>
+                <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-blue-50 p-5 rounded-xl shadow-md border-2 border-primary">
+                    <h4 class="font-bold text-lg text-primary mb-1">確診為原發性 (Polycythemia Vera)</h4>
+                    <p class="text-sm text-slate-700">當所有潛在的繼發性原因皆被排除 (PO<sub>2</sub>正常、影像學無異常、無脫水)，且 EPO 濃度落於正常或偏低區間時，可考慮進行骨髓採樣確認紅血球系增生，最終確診。</p>
+                    <div class="mt-2 text-xs font-semibold bg-white p-2 rounded text-slate-600 border border-blue-100">
+                        治療手段：治療性放血 (Phlebotomy) 搭配細胞減量藥物 (如 Hydroxyurea)。
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Advanced Diagnostics: Bubble Study -->
+        <h2 class="text-2xl font-bold text-slate-700 border-b-2 border-secondary pb-2 mb-6 mt-16"><i class="fas fa-heartbeat mr-2 text-red-500"></i> 進階診斷：心臟病與生理食鹽水攪拌氣泡檢查 (Bubble Study)</h2>
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 mb-10">
+            <h3 class="text-xl font-bold text-slate-800 mb-3">心臟右至左分流 (Right-to-Left Shunt) 如何導致多血症？</h3>
+            <p class="text-slate-600 mb-6 leading-relaxed">當動物患有先天性心肺血管異常（如：反向開放性動脈導管 rPDA、心室/心房中膈缺損合併右心壓力升高、法洛氏四重症）時，缺氧的靜脈血會繞過肺部，直接注入體循環。這種持續性的全身性低血氧（<span class="font-semibold text-danger">PO<sub>2</sub> 下降</span>）會刺激腎臟大量分泌 <strong>EPO</strong>，驅動骨髓過度製造紅血球，形成代償性的繼發性多血症。</p>
+
+            <h3 class="text-xl font-bold text-slate-800 mb-4 border-l-4 border-secondary pl-3">生理食鹽水攪拌氣泡檢查 (Agitated Saline Bubble Study)</h3>
+            <p class="text-slate-600 mb-5">這是一項結合心臟超音波的重要工具，利用注射微氣泡來觀察血流路徑，藉此區分<strong>心內分流 (Intracardiac shunt)</strong> 與<strong>肺內分流 (Intrapulmonary shunt)</strong>。</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <!-- Technique -->
+                <div class="bg-blue-50 rounded-lg p-5 border border-blue-100 shadow-sm">
+                    <h4 class="font-bold text-primary mb-3"><i class="fas fa-syringe mr-2"></i> 操作與影像擷取技巧</h4>
+                    <ul class="list-disc pl-5 text-sm text-slate-700 space-y-2">
+                        <li><strong>製備注射物：</strong> 使用兩支適當大小的注射器與三通接頭（依動物體型決定），抽取適量生理食鹽水與少許空氣，重點在於快速來回攪拌以產生<strong>均勻的微氣泡</strong>後，立即由前臂或手部靜脈快速注射。</li>
+                        <li><strong>超音波擷取：</strong> 建議使用組織諧波造影 (Tissue Harmonic Imaging)。取得心尖四腔室切面或劍突下切面觀察心房中膈，從氣泡進入右心房前開始錄影，持續 10-20 個心跳週期。</li>
+                        <li><strong>增強手法：</strong> 人類醫學使用 Valsalva 動作來增加右心房壓力以誘發分流；由於動物無法配合，獸醫臨床常使用<strong>腹部按壓 (Abdominal compression)</strong> 作為替代方法。</li>
+                    </ul>
+                </div>
+
+                <!-- Interpretation -->
+                <div class="bg-green-50 rounded-lg p-5 border border-green-100 shadow-sm">
+                    <h4 class="font-bold text-green-800 mb-3"><i class="fas fa-stopwatch mr-2"></i> 判讀關鍵：氣泡出現的時間點</h4>
+                    <ul class="list-disc pl-5 text-sm text-slate-700 space-y-3">
+                        <li><span class="font-semibold text-slate-800">正常無分流：</span> 氣泡會被肺微血管網過濾，完全不會進入左心系統。</li>
+                        <li><span class="font-semibold text-danger">心內分流 (如 PFO、ASD)：</span> 氣泡不經過肺循環，會在右心房完全顯影後的 <strong>3 到 6 個心跳內</strong>，迅速出現在左心房或左心室。</li>
+                        <li><span class="font-semibold text-accent">肺內分流 (如 AVMs)：</span> 氣泡需經過肺循環異常血管，會在右心房顯影後 <strong>至少 5 個心跳以上（延遲出現）</strong> 才進入左心。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Vet specific limitations -->
+            <div class="bg-amber-50 rounded-lg p-5 border border-amber-200 shadow-sm">
+                <h4 class="font-bold text-amber-800 mb-3"><i class="fas fa-exclamation-circle mr-2"></i> 獸醫臨床特殊限制與潛在誤差</h4>
+                <div class="space-y-3 text-sm text-slate-700">
+                    <p><strong><i class="fas fa-dog text-amber-600 mr-1"></i> 犬隻的生理性干擾 (偽陽性)：</strong> 研究指出高達 45.3% 的健康犬隻擁有「生理性肺內動靜脈吻合 (IPAVAs)」，會造成延遲的左心氣泡，易與病理性分流混淆。<strong>對策：</strong> 給予氧氣治療 (FiO<sub>2</sub> = 0.4，持續 5 分鐘) 可顯著減少 IPAVAs 的血流，有助於區分生理性與病理性。</p>
+                    <p><strong><i class="fas fa-times-circle text-amber-600 mr-1"></i> 偽陰性可能原因：</strong> 左心房壓力異常升高、氣泡製備不均/量不足、腹部按壓時機或力度不對，或心房中膈持續向右彎曲導致卵圓孔 (PFO) 保持關閉狀態。</p>
+                    <p><strong><i class="fas fa-ban text-red-500 mr-1"></i> 禁忌症：</strong> 若已經由其他影像學明確診斷有顯著的右至左分流，或動物正在懷孕中，則不應進行微氣泡造影。</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-12 text-center text-sm text-slate-400 border-t border-slate-200 pt-6">
+            <p>本文件參考獸醫醫學文獻生成，臨床應用時請依據病患實際狀況綜合判斷。</p>
+        </footer>
+    </div>
+
+</body>
+</html>
